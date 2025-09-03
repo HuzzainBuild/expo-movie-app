@@ -50,7 +50,7 @@ const _Layout = () => {
           overflow: "hidden",
           borderWidth: 1,
           borderColor: "#0f0d23",
-          // bottom: 40,
+          bottom: 50,
         },
       }}
     >
